@@ -1,0 +1,21 @@
+# CUTMAN Django backend — direct dependencies (Python 3.14).
+#
+# Recreate with:
+#   python -m venv .venv
+#   .venv\Scripts\pip install -r requirements.txt      (Windows)
+#   .venv/bin/pip install -r requirements.txt          (POSIX)
+#
+# Database credentials and secrets live in .env (see .env.example).
+
+Django==6.1.4
+djangorestframework==3.18.3
+djangorestframework-simplejwt==5.5.1
+django-cors-headers==4.9.0
+python-dotenv==1.2.4
+psycopg[binary]==3.3.10
+
+# Transitive, pinned for reproducibility (required by simplejwt).
+PyJWT==2.15.1
+
+# Test tooling (not a runtime dependency): `python -m coverage run ...`
+coverage==7.18.0
